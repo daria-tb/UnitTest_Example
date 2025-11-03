@@ -5,7 +5,7 @@ namespace AspNetExample.Shared;
 
 public static class ServiceExtension
 {
-    public static void RegisterService(this IServiceCollection serviceCollection)
+    public static void RegisterSharedServices(this IServiceCollection serviceCollection)
     {
         serviceCollection.AddSingleton<IGuidProvider, GuidProvider>();
         serviceCollection.AddSingleton<IDateTimeProvider, DateTimeProvider>();

@@ -10,6 +10,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetExample.Domain.Test",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetExample.Shared", "AspNetExample.Shared\AspNetExample.Shared.csproj", "{632BC660-49BB-4403-9200-CBF53D25B480}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetExample.Service.Test", "AspNetExample.Service.Test\AspNetExample.Service.Test.csproj", "{34EA9529-32A5-452D-8951-A5D837D33456}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +38,9 @@ Global
 		{632BC660-49BB-4403-9200-CBF53D25B480}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{632BC660-49BB-4403-9200-CBF53D25B480}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{632BC660-49BB-4403-9200-CBF53D25B480}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34EA9529-32A5-452D-8951-A5D837D33456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34EA9529-32A5-452D-8951-A5D837D33456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34EA9529-32A5-452D-8951-A5D837D33456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34EA9529-32A5-452D-8951-A5D837D33456}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
